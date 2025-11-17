@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarX Street - Configuraciones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CarX Street - Configuraciones</h1>
+        <p>Comparte y revisa setups para cada categoría</p>
+    </header>
+
+    <section class="form-section">
+        <h2>Subir nueva configuración</h2>
+        <form id="setupForm">
+
+            <label>Nombre del auto:</label>
+            <input type="text" id="carName" required>
+
+            <label>Categoría:</label>
+            <select id="category" required>
+                <option value="Street">Street</option>
+                <option value="Racing">Racing</option>
+                <option value="Drift">Drift</option>
+                <option value="Offroad">Offroad</option>
+            </select>
+
+            <label>Motor:</label>
+            <textarea id="engine" required></textarea>
+
+            <label>Suspensión:</label>
+            <textarea id="suspension" required></textarea>
+
+            <label>Transmisión:</label>
+            <textarea id="transmission" required></textarea>
+
+            <label>Neumáticos:</label>
+            <textarea id="tires" required></textarea>
+
+            <label>Notas extra:</label>
+            <textarea id="extra"></textarea>
+
+            <button type="submit">Guardar configuración</button>
+        </form>
+    </section>
+
+    <section class="list-section">
+        <h2>Configuraciones guardadas</h2>
+        <div id="setupList"></div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #eee;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #222;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #444;
+}
+
+h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.form-section, .list-section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    background: #222;
+    border: 1px solid #444;
+    color: #eee;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    background: #0af;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #09c;
+}
+
+.setup-card {
+    background: #1a1a1a;
+    padding: 15px;
+    border: 1px solid #333;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
